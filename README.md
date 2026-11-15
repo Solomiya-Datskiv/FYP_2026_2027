@@ -1,6 +1,47 @@
 # FYP_2026_2027
 Final Year IDAD Project repository by Solomiya Datskiv C00301892
 
+
+# 09.11 - 15.11 Progress Report
+
+The website has a short colour test, an easy to understand results page, and guides about colour vision.
+The extension lets you open any image (a screenshot, a photo or artwork) and click on it to find the exact colour: HEX code, RGB values and the nearest colour name.
+
+It is useful for people who find some colours hard to tell apart, and for designers who need an exact colour from a picture. IMPORTANT > For this project, nothing is uploaded or stored on a server and the tool never gives a medical diagnosis.
+
+## What I have done so far, this week and previous
+- Changed the extension idea. It used to read colours from a website's code, but many sites don't have tidy code. Now it reads colours directly from an image, so it works on anything.
+- Made low to medium fidelity wireframes for the main website pages (below)
+- Coded a few very simple website pages. They have no final styles yet. My focus to get the structure and navigation working
+- Researched visual styles, fonts and an accessible colour palette for the final design
+
+## Wireframes
+These show the layout of each page. Not the final look, because I haven't finalized the visual identity yet.
+
+![Low to Medium Fidelity Wireframes](DESIGN/Low_to_Medium_Fidelity_Wireframes.png)
+
+## How will the image colours be read? (question answer)
+Reading colours from an image has three separate jobs, so I plan to use a different tool for each:
+
+1. **Finding the colour under the cursor:** the browser's built-in canvas. It can read the exact value of any pixel, so no library is needed.
+2. **Analysing the image:** ImageMagick, the library suggested, in its WebAssembly version, which runs inside the browser. I will use it for things like finding the main colours in an image and measuring areas of similar colour.
+3. **Colour maths:** a small colour library to convert colours and measure how different two colours are. I will write the colour vision simulation myself, because it is the core of the project.
+
+To check that this is a good choice, I plan to compare ImageMagick with two lighter alternatives, Color Thief and node-vibrant, on about ten different images. I will compare speed, quality of the results, file size and etc.
+
+## Problems so far
+- ImageMagick is new to me, and I need to check how it runs inside a Chrome extension.
+- Colours look different on different screens, which affects how reliable any colour test can be. So I will state this clearly on the website.
+
+## Next steps
+1. Build the extension version that opens an image and shows the colour under the cursor.
+2. Run the comparison of ImageMagick and the alternatives.
+3. Keep coding the website pages, then add the final styles.
+4. Update the project documents to match the new extension idea.
+
+
+
+
 Reading Week Summary
 
 ## What I have done:
