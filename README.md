@@ -42,7 +42,7 @@ To check that this is a good choice, I plan to compare ImageMagick with two ligh
 
 
 
-Reading Week Summary
+# Reading Week Summary
 
 ## What I have done:
 - Created the initial folder structure and starter files for the website.
